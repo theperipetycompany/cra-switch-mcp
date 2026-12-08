@@ -1,0 +1,7 @@
+FROM node:22-alpine
+
+WORKDIR /app
+COPY package.json ./
+COPY dist ./dist
+
+CMD ["node", "dist/cli.js"]
