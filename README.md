@@ -1,5 +1,7 @@
 # CRA-Switch MCP Server (`@craswitch/mcp-server`)
 
+[![theperipetycompany/cra-switch-mcp MCP server](https://glama.ai/mcp/servers/theperipetycompany/cra-switch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/theperipetycompany/cra-switch-mcp)
+
 Zero-dependency Model Context Protocol (MCP) server for **EU Cyber Resilience Act (Regulation (EU) 2024/2847) Article 14** vulnerability triage, ENISA Single Reporting Platform (SRP) 24h/72h/14d draft worksheets, EU-27 CSIRT routing, `.cra-vex.json` v2 management, and Ed25519 OpenVEX signature verification.
 
 Maintained by **The Peripety Company, LLC** — Official MCP Registry ID: **`dev.craswitch/mcp-server`**.
@@ -13,9 +15,10 @@ Available in **two transports** (both require zero API keys to start):
 
 ## Try it on Glama
 
-CRA-Switch is verified and live on Glama (`dev.craswitch/mcp-server`, Healthy, 100% 24h uptime):
+CRA-Switch is verified and live in both Glama catalogs:
 
-- Browse all exposed tools, transport metadata, and quality score on the **[CRA-Switch Glama Connector Listing](https://glama.ai/mcp/connectors/dev.craswitch/mcp-server)**
+- **Open-Source MCP Server Listing (6/6 stdio tools verified):** **[glama.ai/mcp/servers/theperipetycompany/cra-switch-mcp](https://glama.ai/mcp/servers/theperipetycompany/cra-switch-mcp)** — browse all tools, check the live quality score, or deploy/try in browser
+- **Hosted Remote Connector Listing (100% 24h uptime):** **[glama.ai/mcp/connectors/dev.craswitch/mcp-server](https://glama.ai/mcp/connectors/dev.craswitch/mcp-server)**
 - Test the live endpoint directly in your browser using **[Glama MCP Inspector](https://glama.ai/mcp/inspector)** (`https://mcp.craswitch.dev/mcp`)
 
 Full connector documentation, OAuth 2.1 + PKCE S256 details, and privacy/DPA notices: **[https://craswitch.dev/docs/mcp](https://craswitch.dev/docs/mcp)**
