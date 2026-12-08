@@ -1,0 +1,52 @@
+{
+  "name": "@craswitch/mcp-server",
+  "mcpName": "dev.craswitch/mcp-server",
+  "version": "2.1.0",
+  "type": "module",
+  "description": "Zero-dependency MCP server for EU Cyber Resilience Act (CRA) Article 14 CVE triage, .cra-vex.json v2 management, ENISA SRP 1:1 draft worksheets, and Ed25519 OpenVEX verification.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theperipetycompany/cra-switch-mcp.git"
+  },
+  "homepage": "https://craswitch.dev/docs/mcp",
+  "bugs": {
+    "url": "https://github.com/theperipetycompany/cra-switch-mcp/issues"
+  },
+  "author": "The Peripety Company, LLC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "eu-cra",
+    "cyber-resilience-act",
+    "enisa",
+    "openvex",
+    "sbom",
+    "mcp",
+    "mcp-server",
+    "security",
+    "vulnerability-triage"
+  ],
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md",
+    "llms-install.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./dist/cli.js",
+    "test": "node --test ./test/smoke.test.mjs"
+  },
+  "bin": {
+    "craswitch-mcp": "./dist/cli.js",
+    "cra-switch-mcp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js",
+    "./server": "./dist/server.js",
+    "./cli": "./dist/cli.js"
+  }
+}

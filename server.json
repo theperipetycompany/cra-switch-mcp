@@ -1,0 +1,64 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.craswitch/mcp-server",
+  "title": "CRA-Switch EU CRA Article 14 & OpenVEX MCP Server",
+  "description": "EU CRA Article 14 CVE triage, ENISA SRP 24h worksheets, CSIRT mapping & Ed25519 OpenVEX MCP.",
+  "websiteUrl": "https://craswitch.dev/docs/mcp",
+  "repository": {
+    "url": "https://github.com/theperipetycompany/cra-switch-mcp",
+    "source": "github"
+  },
+  "version": "2.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.craswitch.dev/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@craswitch/mcp-server",
+      "version": "2.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CRA_SWITCH_URL",
+          "description": "Optional CRA-Switch API base URL (defaults to https://craswitch.dev).",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "https://craswitch.dev"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "craswitch_scan_lockfile",
+      "description": "Scan a lockfile or CycloneDX/SPDX SBOM against CISA KEV & ENISA EUVD feeds using the 4-state EU CRA triage machine (raw matches enter triage_required — never starting a statutory 24h clock automatically)."
+    },
+    {
+      "name": "craswitch_init_vex",
+      "description": "Scaffold a schema-valid .cra-vex.json v2 file with security contact, Coordinator CSIRT, EU member states, suppressions, and triageEvents arrays."
+    },
+    {
+      "name": "craswitch_add_suppression",
+      "description": "Append a spec-compliant OpenVEX v0.2.0 not_affected suppression and auditable triageEvents timestamp entry to .cra-vex.json v2."
+    },
+    {
+      "name": "craswitch_draft_enisa_srp",
+      "description": "Generate a 1:1 ENISA SRP manual web-form copy-paste worksheet and parallel Article 14(8) customer advisory draft (never auto-submits to ENISA)."
+    },
+    {
+      "name": "verify_vex_signature",
+      "description": "Fetch /.well-known/vex.json?repo=<org>/<repo> and cryptographically verify its Ed25519 signature via WebCrypto."
+    },
+    {
+      "name": "scan_lockfile_kev",
+      "description": "Legacy alias for lockfile KEV scanning."
+    }
+  ]
+}
